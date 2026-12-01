@@ -3,7 +3,7 @@
   "lifetime": 0,
   "level": 1,
   "streak_weeks": 0,
-  "week_start": "2026-11-15",
+  "week_start": "2026-11-29",
   "fifth_paid": false,
   "quest_target": 0,
   "quest_awarded": false,
@@ -18,7 +18,7 @@
     "chests_opened": 0,
     "fifth_ever": false
   },
-  "comeback_pending": false,
+  "comeback_pending": true,
   "done_log": [],
   "next_id": 1
 }
