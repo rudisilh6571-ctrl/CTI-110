@@ -262,5 +262,17 @@
     "completed_at": null,
     "points_earned": 0,
     "chest_awarded": false
+  },
+  {
+    "id": 26,
+    "title": "Try NET 126 Packet tracer 9.3.4 if time allows",
+    "size": "large",
+    "due": "2026-12-10",
+    "done": false,
+    "added_on": "2026-12-03",
+    "completed_on": null,
+    "completed_at": null,
+    "points_earned": 0,
+    "chest_awarded": false
   }
 ]
