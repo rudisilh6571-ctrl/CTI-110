@@ -226,5 +226,41 @@
     "completed_at": null,
     "points_earned": 0,
     "chest_awarded": false
+  },
+  {
+    "id": 23,
+    "title": "Complete M8Bonus - Pygame,2,12/07/2026",
+    "size": "medium",
+    "due": "2026-12-07",
+    "done": false,
+    "added_on": "2026-12-03",
+    "completed_on": null,
+    "completed_at": null,
+    "points_earned": 0,
+    "chest_awarded": false
+  },
+  {
+    "id": 24,
+    "title": "Complete M8Bonus - Pygame",
+    "size": "medium",
+    "due": "2026-12-07",
+    "done": false,
+    "added_on": "2026-12-03",
+    "completed_on": null,
+    "completed_at": null,
+    "points_earned": 0,
+    "chest_awarded": false
+  },
+  {
+    "id": 25,
+    "title": "Do Courses Evaluation for all courses",
+    "size": "large",
+    "due": "2026-12-10",
+    "done": false,
+    "added_on": "2026-12-03",
+    "completed_on": null,
+    "completed_at": null,
+    "points_earned": 0,
+    "chest_awarded": false
   }
 ]
