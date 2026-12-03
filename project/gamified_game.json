@@ -1,24 +1,61 @@
 {
-  "vault": 0,
-  "lifetime": 0,
-  "level": 1,
+  "vault": 608,
+  "lifetime": 608,
+  "level": 3,
   "streak_weeks": 0,
-  "week_start": "2026-11-22",
+  "week_start": "2026-11-29",
   "fifth_paid": false,
-  "quest_target": 0,
+  "quest_target": 9,
   "quest_awarded": false,
-  "chests": [],
+  "chests": [
+    "boss"
+  ],
   "pity": 0,
-  "inventory": [],
+  "inventory": [
+    {
+      "name": "A bigger treat of your choice",
+      "tier": "platinum",
+      "source": "chest",
+      "earned": "2026-12-03"
+    }
+  ],
   "claimed": [],
   "yarn_spent": 0.0,
-  "badges": {},
+  "badges": {
+    "comeback_kid": "2026-12-03",
+    "boss_slayer": "2026-12-03"
+  },
   "stats": {
     "crits": 0,
-    "chests_opened": 0,
+    "chests_opened": 1,
     "fifth_ever": false
   },
-  "comeback_pending": true,
-  "done_log": [],
-  "next_id": 5
+  "comeback_pending": false,
+  "done_log": [
+    {
+      "id": 1,
+      "date": "2026-12-03",
+      "due": "2026-12-01",
+      "size": "boss",
+      "on_time": false,
+      "hour": 18
+    },
+    {
+      "id": 3,
+      "date": "2026-12-03",
+      "due": "2026-12-01",
+      "size": "boss",
+      "on_time": false,
+      "hour": 18
+    },
+    {
+      "id": 4,
+      "date": "2026-12-03",
+      "due": "2026-12-01",
+      "size": "small",
+      "on_time": false,
+      "hour": 18
+    }
+  ],
+  "next_id": 23
 }
