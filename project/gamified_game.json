@@ -1,15 +1,13 @@
 {
-  "vault": 608,
-  "lifetime": 608,
+  "vault": 308,
+  "lifetime": 308,
   "level": 3,
   "streak_weeks": 0,
   "week_start": "2026-11-29",
   "fifth_paid": false,
   "quest_target": 9,
   "quest_awarded": false,
-  "chests": [
-    "boss"
-  ],
+  "chests": [],
   "pity": 0,
   "inventory": [
     {
@@ -34,14 +32,6 @@
   "done_log": [
     {
       "id": 1,
-      "date": "2026-12-03",
-      "due": "2026-12-01",
-      "size": "boss",
-      "on_time": false,
-      "hour": 18
-    },
-    {
-      "id": 3,
       "date": "2026-12-03",
       "due": "2026-12-01",
       "size": "boss",
